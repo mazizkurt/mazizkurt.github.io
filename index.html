@@ -1,360 +1,394 @@
 <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        <!--=============== FAVICON ===============-->
-        <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
-        
-        <!--=============== REMIX ICONS ===============-->
-        <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+    <title>Muhammed Aziz Kurt · Full-Stack Yazılım Mühendisi</title>
+    <meta name="description" content="Java, .NET, Node.js, React ve Angular ile uçtan uca web ve mobil uygulamalar geliştiren full-stack yazılım mühendisi. Projeler, iş deneyimi ve güncel CV.">
 
-        <!--=============== CSS ===============-->
-        <link rel="stylesheet" href="assets/css/styles.css">
+    <!-- Dil sürümleri -->
+    <link rel="canonical" href="https://mazizkurt.github.io/">
+    <link rel="alternate" hreflang="tr" href="https://mazizkurt.github.io/">
+    <link rel="alternate" hreflang="en" href="https://mazizkurt.github.io/en/">
 
-        <title>M.Aziz Kurt - Portfolio</title>
-    </head>
-    <body>
-        <!--=============== HEADER ===============-->
-        <header class="profile container">
-            <!-- Theme button -->
-            <i class="ri-moon-line change-theme" id="theme-button"></i>
+    <!-- LinkedIn, WhatsApp vb. paylaşım önizlemesi -->
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://mazizkurt.github.io/">
+    <meta property="og:title" content="Muhammed Aziz Kurt · Full-Stack Yazılım Mühendisi">
+    <meta property="og:description" content="Projeler, iş deneyimi, beceriler ve güncel CV.">
+    <meta property="og:image" content="https://mazizkurt.github.io/assets/img/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
 
-            <div class="profile__container grid">
-                <div class="profile__data">
-                    <div class="profile__border">
-                        <div class="profile__perfil">
-                            <!-- Insert your image, according to the example size of the portfolio -->
-                            <img src="assets/img/IMG_1093 2.jpg" alt="">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/img/favicon.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+    <meta name="theme-color" content="#111827">
+
+    <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <!-- Kayıtlı tema, sayfa çizilmeden önce uygulanır -->
+    <script>
+        try {
+            const theme = localStorage.getItem('selected-theme')
+            if (theme) document.documentElement.dataset.theme = theme
+        } catch {}
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Muhammed Aziz Kurt",
+        "jobTitle": "Full-Stack Yazılım Mühendisi",
+        "url": "https://mazizkurt.github.io/",
+        "image": "https://mazizkurt.github.io/assets/img/muhammed-aziz-kurt.jpg",
+        "address": { "@type": "PostalAddress", "addressLocality": "Erzurum", "addressCountry": "TR" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Atatürk Üniversitesi" },
+        "sameAs": [
+            "https://www.linkedin.com/in/muhammed-aziz-kurt-b35004125",
+            "https://github.com/mazizkurt"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <a class="skip" href="#icerik">İçeriğe geç</a>
+
+    <!-- İkonlar: Remix Icon 2.5.0 (Apache 2.0) -->
+    <svg class="sprite" aria-hidden="true">
+        <symbol id="i-download" viewBox="0 0 24 24"><path d="M13 10h5l-6 6-6-6h5V3h2v7zm-9 9h16v-7h2v8a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-8h2v7z"/></symbol>
+        <symbol id="i-out" viewBox="0 0 24 24"><path d="M16.004 9.414l-8.607 8.607-1.414-1.414L14.589 8H7.004V6h11v11h-2V9.414z"/></symbol>
+        <symbol id="i-sun" viewBox="0 0 24 24"><path d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12zm0-2a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM11 1h2v3h-2V1zm0 19h2v3h-2v-3zM3.515 4.929l1.414-1.414L7.05 5.636 5.636 7.05 3.515 4.93zM16.95 18.364l1.414-1.414 2.121 2.121-1.414 1.414-2.121-2.121zm2.121-14.85l1.414 1.415-2.121 2.121-1.414-1.414 2.121-2.121zM5.636 16.95l1.414 1.414-2.121 2.121-1.414-1.414 2.121-2.121zM23 11v2h-3v-2h3zM4 11v2H1v-2h3z"/></symbol>
+        <symbol id="i-moon" viewBox="0 0 24 24"><path d="M10 7a7 7 0 0 0 12 4.9v.1c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2h.1A6.979 6.979 0 0 0 10 7zm-6 5a8 8 0 0 0 15.062 3.762A9 9 0 0 1 8.238 4.938 7.999 7.999 0 0 0 4 12z"/></symbol>
+        <symbol id="i-web" viewBox="0 0 24 24"><path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10-4.477 10-10 10zm-2.29-2.333A17.9 17.9 0 0 1 8.027 13H4.062a8.008 8.008 0 0 0 5.648 6.667zM10.03 13c.151 2.439.848 4.73 1.97 6.752A15.905 15.905 0 0 0 13.97 13h-3.94zm9.908 0h-3.965a17.9 17.9 0 0 1-1.683 6.667A8.008 8.008 0 0 0 19.938 13zM4.062 11h3.965A17.9 17.9 0 0 1 9.71 4.333 8.008 8.008 0 0 0 4.062 11zm5.969 0h3.938A15.905 15.905 0 0 0 12 4.248 15.905 15.905 0 0 0 10.03 11zm4.259-6.667A17.9 17.9 0 0 1 15.973 11h3.965a8.008 8.008 0 0 0-5.648-6.667z"/></symbol>
+        <symbol id="i-desktop" viewBox="0 0 24 24"><path d="M4 16h16V5H4v11zm9 2v2h4v2H7v-2h4v-2H2.992A.998.998 0 0 1 2 16.993V4.007C2 3.451 2.455 3 2.992 3h18.016c.548 0 .992.449.992 1.007v12.986c0 .556-.455 1.007-.992 1.007H13z"/></symbol>
+    </svg>
+
+    <!--=============== BAŞLIK ===============-->
+    <header class="hero">
+        <div class="hero__field">
+            <svg class="hero__v" viewBox="0 0 1280 520" aria-hidden="true"><path d="M0 0H1280L790 440C740 485 690 520 640 520C590 520 540 485 490 440Z"/></svg>
+
+            <nav class="bar" aria-label="Sayfa menüsü">
+                <ul class="bar__sections">
+                    <li><a href="#projeler">Projeler</a></li>
+                    <li><a href="#deneyim">Deneyim</a></li>
+                    <li><a href="#beceriler">Beceriler</a></li>
+                    <li><a href="#egitim">Eğitim</a></li>
+                    <li><a href="#iletisim">İletişim</a></li>
+                </ul>
+                <a class="bar__lang" href="en/" hreflang="en" lang="en">English</a>
+                <button class="bar__theme" id="theme-button" type="button" aria-label="Koyu tema" aria-pressed="false">
+                    <svg class="icon icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
+                    <svg class="icon icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+                </button>
+            </nav>
+
+            <div class="hero__text">
+                <h1>Muhammed Aziz Kurt</h1>
+                <p class="hero__role">Full-Stack Yazılım Mühendisi</p>
+                <p class="hero__stack">Java · .NET · React · Angular · Node.js</p>
+            </div>
+
+            <img class="hero__photo" src="assets/img/muhammed-aziz-kurt.jpg" width="600" height="600" alt="Muhammed Aziz Kurt" fetchpriority="high">
+        </div>
+
+        <div class="hero__sides wrap">
+            <address class="hero__contact">
+                <span>Erzurum, Türkiye</span>
+                <a href="tel:+905465450925">+90 546 545 09 25</a>
+                <a href="mailto:m.aziz.kurt25@gmail.com">m.aziz.kurt25@gmail.com</a>
+            </address>
+            <div class="hero__actions">
+                <a class="button" href="assets/pdf/Muhammed-Aziz-Kurt-CV.pdf" download>
+                    <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+                    CV’yi indir (PDF)
+                </a>
+                <p class="hero__links">
+                    <a href="https://www.linkedin.com/in/muhammed-aziz-kurt-b35004125">LinkedIn</a>
+                    <a href="https://github.com/mazizkurt">GitHub</a>
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <main id="icerik">
+        <!--=============== PROFİL ===============-->
+        <section class="wrap row intro" aria-labelledby="profil-baslik">
+            <h2 class="label" id="profil-baslik">Profil</h2>
+            <p class="intro__text">
+                <mark>7 yılı aşkın</mark> süredir web ve mobil uygulamaları uçtan uca geliştiriyorum. İdefix’te
+                <mark>milyonlarca kullanıcıya</mark> hizmet veren <span class="nowrap">e-ticaret</span> uygulamalarını, Erzurum Büyükşehir
+                Belediyesi’nde <mark>1000’den fazla çalışanın</mark> kullandığı takip sistemlerini geliştirdim;
+                <mark>10’dan fazla mobil uygulamamı</mark> App Store ve Google Play’de yayınladım. Backend’de
+                Java/Spring Boot, .NET Core ve Node.js, arayüzde Angular ve React/Next.js ile çalışıyorum.
+            </p>
+        </section>
+
+        <!--=============== PROJELER ===============-->
+        <section id="projeler" aria-labelledby="projeler-baslik">
+            <div class="wrap">
+                <h2 id="projeler-baslik">Projeler</h2>
+            </div>
+
+            <article class="feature">
+                <div class="wrap">
+                    <div class="row">
+                        <p class="label">2026 – Devam ediyor</p>
+                        <div class="feature__intro">
+                            <h3>Pushify</h3>
+                            <p class="lead">Uygulamaları kendi sunucularında, tek panelden, konteyner olarak yayına alıp yönetmeyi sağlayan açık kaynaklı deployment platformu. Tamamını ben geliştirdim.</p>
+                            <p>Web paneli, backend API ve CLI’dan oluşan katmanlı bir mimari tasarladım. Kimlik doğrulama GitHub OAuth2 ve JWT ile çalışıyor; rol tabanlı erişim kontrolü (RBAC) ve etkinlik kayıtları da platformun parçası.</p>
                         </div>
+                        <p class="side"><a class="visit" href="https://pushify.dev">pushify.dev <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
                     </div>
 
-                    <h2 class="profile__name">M.Aziz KURT</h2>
-                    <h3 class="profile__profession">Software Developer</h3>
+                    <h4 class="flow__title">Push’tan yayına</h4>
+                    <ol class="flow">
+                        <li>
+                            <strong>Push</strong>
+                            Deploy, push ile otomatik başlar; önizleme (preview) deploy’ları da desteklenir.
+                        </li>
+                        <li>
+                            <strong>Kuyruk</strong>
+                            Deploy ve metrik toplama işleri BullMQ kuyruklarında asenkron çalışır.
+                        </li>
+                        <li>
+                            <strong>Derleme</strong>
+                            Uygulama Docker ile derlenir ve konteyner olarak dağıtılır.
+                        </li>
+                        <li>
+                            <strong>Yayın</strong>
+                            Linux sunucu kurulumu, Nginx yapılandırması ve Let’s Encrypt SSL otomatik yapılır.
+                        </li>
+                        <li>
+                            <strong>İzleme</strong>
+                            Gerçek zamanlı metrikler ve sağlık kontrolleri; e-posta, Slack ve webhook bildirimleri.
+                        </li>
+                    </ol>
 
-                    <ul class="profile__social">
-                        <a href="https://www.instagram.com/aziz.kurt_" target="_blank" class="profile__social-link">
-                            <i class="ri-instagram-line"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/muhammed-aziz-kurt-b35004125" target="_blank" class="profile__social-link">
-                            <i class="ri-linkedin-box-line"></i>
-                        </a>
-                        <a href="https://github.com/mazizkurt" target="_blank" class="profile__social-link">
-                            <i class="ri-github-line"></i>
-                        </a>
+                    <p class="stack">Next.js 15, TypeScript, Hono, PostgreSQL, Drizzle ORM, Redis/BullMQ, Docker, WebSocket</p>
+                </div>
+            </article>
+
+            <div class="wrap">
+                <article class="row entry">
+                    <p class="label">2023 – Devam ediyor</p>
+                    <div>
+                        <h3>Eduthon, Okul Yönetim Sistemi</h3>
+                        <p class="lead">Okul ve kursların idari süreçlerini yöneten çok modüllü kurumsal web uygulaması. Uçtan uca ben geliştirdim.</p>
+                        <ul class="points">
+                            <li>Katmanlı mimaride Express REST API’sini ve React SPA arayüzünü tasarladım; JWT kimlik doğrulama ve rol bazlı yetkilendirme uyguladım.</li>
+                            <li>PostgreSQL şemasını ve veri modelini tasarladım; sık erişilen verileri Redis’te önbelleğe alarak sorgu yükünü ve yanıt sürelerini düşürdüm.</li>
+                            <li>API’yi Swagger/OpenAPI 3.0 ile dokümante ettim.</li>
+                            <li>Uygulamayı Docker ile paketleyip Linux sunucuda, Nginx reverse proxy ve SSL arkasında üretime aldım; bakımını sürdürüyorum.</li>
+                        </ul>
+                        <p class="stack">React (SPA), Express, PostgreSQL, Redis, JWT, Swagger/OpenAPI 3.0, Docker, Nginx, Linux</p>
+                    </div>
+                    <div class="side">
+                        <p><a class="visit" href="https://eduthon.com.tr">eduthon.com.tr <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+                        <h4>Modüller</h4>
+                        <ul class="plain">
+                            <li>Ön kayıt</li>
+                            <li>Kesin kayıt</li>
+                            <li>Sınıf</li>
+                            <li>Ders programı</li>
+                            <li>Site yönetimi</li>
+                            <li>Finans</li>
+                            <li>Raporlama</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="row entry">
+                    <p class="label">2024 – Devam ediyor</p>
+                    <div>
+                        <h3>Mobil uygulamalar (iOS ve Android)</h3>
+                        <ul class="points">
+                            <li>React Native (Expo) ile geliştirdiğim 10’dan fazla uygulamayı App Store ve Google Play’de yayınladım; mağaza, sürüm yönetimi ve çoklu dil süreçlerini yürütüyorum.</li>
+                            <li>Uygulamaların Node.js backend servislerini, kimlik doğrulama ve bildirim altyapısını geliştirdim; Google Drive ve Dropbox gibi üçüncü taraf API’lerle entegre ettim.</li>
+                        </ul>
+                        <p class="stack">React Native (Expo), TypeScript, Node.js</p>
+                    </div>
+                    <div class="side">
+                        <p><a class="visit" href="https://pushifystudio.com">pushifystudio.com <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+                        <h4>Mağazalardaki yayıncı adı</h4>
+                        <ul class="plain">
+                            <li>App Store: Aziz Kurt</li>
+                            <li>Google Play: Pushify LLC</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <section class="row entry" aria-labelledby="onceki-baslik">
+                    <h3 class="label" id="onceki-baslik">Önceki projeler</h3>
+                    <ul class="earlier">
+                        <li>
+                            <img src="assets/img/sporthon.png" width="48" height="48" alt="" loading="lazy">
+                            <div><a href="https://apps.apple.com/tr/app/sporthon/id1661417338">Sporthon</a><span>Rezervasyon sistemi, mobil</span></div>
+                        </li>
+                        <li>
+                            <img src="assets/img/hadisat.jpeg" width="48" height="48" alt="" loading="lazy">
+                            <div>Hadisat<span>Mobil uygulama</span></div>
+                        </li>
+                        <li>
+                            <img src="assets/img/prayer.png" width="48" height="48" alt="" loading="lazy">
+                            <div>Namaz Vakti ve Kıble Yönü<span>Mobil uygulama</span></div>
+                        </li>
+                        <li>
+                            <img src="assets/img/qrbargen.png" width="48" height="48" alt="" loading="lazy">
+                            <div>QR Kod ve Barkod<span>Oluşturma ve okuma, mobil</span></div>
+                        </li>
+                        <li>
+                            <span class="tile"><svg class="icon" aria-hidden="true"><use href="#i-web"/></svg></span>
+                            <div>Atahan Eğitim Kurumları<span>Web uygulaması</span></div>
+                        </li>
+                        <li>
+                            <span class="tile"><svg class="icon" aria-hidden="true"><use href="#i-desktop"/></svg></span>
+                            <div>Snapmeet<span>Görüntülü toplantı, masaüstü</span></div>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+        </section>
+
+        <!--=============== İŞ DENEYİMİ ===============-->
+        <section class="wrap" id="deneyim" aria-labelledby="deneyim-baslik">
+            <h2 id="deneyim-baslik">İş deneyimi</h2>
+
+            <article class="row entry">
+                <p class="label">May 2022 – Devam ediyor</p>
+                <div>
+                    <h3>Yazılım Geliştirme Uzmanı, Front-End</h3>
+                    <p class="org">Path Product and Software House</p>
+                    <ul class="points">
+                        <li>İdefix’te son kullanıcı (Next.js) ve satıcı paneli (React) uygulamalarını geliştirdim.</li>
+                        <li>Backend ekibiyle REST API sözleşmelerini tasarladım, JWT kimlik doğrulama akışlarını arayüzde uyguladım.</li>
+                        <li>Docker/Jenkins CI/CD süreçleriyle front-end sürümlerini test, staging ve üretim ortamlarına dağıttım.</li>
                     </ul>
                 </div>
+                <p class="side figure"><strong>Milyonlarca</strong> İdefix kullanıcısı</p>
+            </article>
 
-                <div class="profile__info grid">
-                    <div class="profile__info-group">
-                        <h3 class="profile__info-number">5</h3>
-                        <p class="profile__info-description">
-                            Years of <br> work
-                        </p>
-                    </div>
-                    <div class="profile__info-group">
-                        <h3 class="profile__info-number">+20</h3>
-                        <p class="profile__info-description">
-                            Completed <br> projects
-                        </p>
-                    </div>
-                    <div class="profile__info-group">
-                        <h3 class="profile__info-number">+25</h3>
-                        <p class="profile__info-description">Satisfied <br> customers</p>
-                    </div>
+            <article class="row entry">
+                <p class="label">Haz 2021 – May 2022</p>
+                <div>
+                    <h3>Bilgisayar Mühendisi</h3>
+                    <p class="org">Erzurum Büyükşehir Belediyesi, Kariyer A.Ş.</p>
+                    <ul class="points">
+                        <li>Belediyenin personel ve araç takip sistemlerini .NET Core ve Angular ile geliştirdim.</li>
+                        <li>Erzurum Büyükşehir Belediyesi mobil uygulamasını geliştirip yayınladım; vatandaşla başkanı canlı görüştüren Socket tabanlı projeyi hayata geçirdim.</li>
+                        <li>Java/Spring Boot servislerinde ve mevcut .NET/Java sistemlerinde bakım ve geliştirme yaptım, JWT ile rol bazlı güvenliği uyguladım.</li>
+                    </ul>
                 </div>
+                <p class="side figure"><strong>1000+</strong> takip sistemi kullanıcısı</p>
+            </article>
 
-                <div class="profile__buttons">
-                    <!-- Insert your CV -->
-                    <a download="" href="assets/pdf/Muhammed-Aziz-Kurt-CV.pdf" class="button">
-                        Download CV <i class="ri-download-line"></i>
-                    </a>
-
-                    <div class="profile__buttons-small">
-                        <!-- Insert a real number plus country code -->
-                        <a href="https://api.whatsapp.com/send?phone=+905465450925&text=Merhaba, daha fazla bilgi alabilir miyim ?" target="_blank" class="button button__small button__gray">
-                            <i class="ri-whatsapp-line"></i>
-                        </a>
-                        <!-- Insert your brand name or profile -->
-                        <a href="https://m.me/aziz.kurt.986227" target="_blank" class="button button__small button__gray">
-                            <i class="ri-messenger-line"></i>
-                        </a>
-                    </div>
+            <article class="row entry">
+                <p class="label">Oca 2018 – Haz 2021</p>
+                <div>
+                    <h3>Bilgisayar Mühendisi / Bilgi İşlem Sorumlusu</h3>
+                    <p class="org">Erzurum Büyükşehir Belediyesi, Esker A.Ş.</p>
+                    <ul class="points">
+                        <li>Erzenderi e-ticaret platformunu PHP ve MySQL ile geliştirdim, mobil uygulamasını React Native ile yayınladım.</li>
+                        <li>Belediye iştirakinin iş süreçlerini dijitalleştiren kurumsal uygulamaları .NET ve Angular ile geliştirdim.</li>
+                        <li>Bilgi işlem sorumlusu olarak mevcut sistemlerin bakımını, performans iyileştirmesini ve sürdürülebilirliğini yönettim.</li>
+                    </ul>
                 </div>
-            </div>
-        </header>
+                <p class="side figure"><strong>Ayda 500</strong> Erzenderi siparişi</p>
+            </article>
+        </section>
 
-        <!--=============== MAIN ===============-->
-        <main class="main">
-            <section class="filters container">
-                <!--=============== FILTERS TABS ===============-->
-                <ul class="filters__content">
-                    <button class="filters__button filter-tab-active" data-target="#projects">
-                        Projects
-                    </button>
-                    <button class="filters__button" data-target="#skills">
-                        Skills
-                    </button>
-                </ul>
+        <!--=============== BECERİLER ===============-->
+        <section class="wrap" id="beceriler" aria-labelledby="beceriler-baslik">
+            <h2 id="beceriler-baslik">Beceriler</h2>
 
-                <div class="filters__sections">
-                    <!--=============== PROJECTS ===============-->
-                    <div class="projects__content grid filters__active" data-content id="projects">
-                        
-                         <article class="projects__card">
-                            <!-- Insert your image in a rectangular format (Ex: 600 x 400, 1000 x 800, 1200 x 1000, etc) -->
-                            <img src="assets/img/sporthon.png" alt="" class="projects__img">
-
-                            <div class="projects__modal">
-                                <div>
-                                    <span class="projects__subtitle">Mobile App</span>
-                                    <h3 class="projects__title">Sporthon(Reservation System)</h3>
-                                    <a href="https://apps.apple.com/tr/app/sporthon/id1661417338?l=tr" class="projects__button button button__small">
-                                        <i class="ri-link"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-                        
-                        <article class="projects__card">
-                            <!-- Insert your image in a rectangular format (Ex: 600 x 400, 1000 x 800, 1200 x 1000, etc) -->
-                            <img src="assets/img/hadisat.png" alt="" class="projects__img">
-
-                            <div class="projects__modal">
-                                <div>
-                                    <span class="projects__subtitle">Mobile App</span>
-                                    <h3 class="projects__title">Hadisat</h3>
-                                    <a href="#" class="projects__button button button__small">
-                                        <i class="ri-link"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="projects__card">
-                            <img src="assets/img/prayer.png" alt="" class="projects__img">
-                            <div class="projects__modal">
-                                <div>
-                                    <span class="projects__subtitle">Mobile App</span>
-                                    <h3 class="projects__title">Prayer Time & Qibla Direction</h3>
-                                    <a href="#" class="projects__button button button__small">
-                                        <i class="ri-link"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="projects__card">
-                            <img src="assets/img/project3.jpg" alt="" class="projects__img">
-
-                            <div class="projects__modal">
-                                <div>
-                                    <span class="projects__subtitle">Web App</span>
-                                    <h3 class="projects__title">Atahan Educational Institutions</h3>
-                                    <a href="#" class="projects__button button button__small">
-                                        <i class="ri-link"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="projects__card">
-                            <img src="assets/img/qrbargen.png" alt="" class="projects__img">
-
-                            <div class="projects__modal">
-                                <div>
-                                    <span class="projects__subtitle">Mobile App</span>
-                                    <h3 class="projects__title">QrCode, Barcode Creating and Reading</h3>
-                                    <a href="#" class="projects__button button button__small">
-                                        <i class="ri-link"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="projects__card">
-                            <img src="assets/img/project5.jpg" alt="" class="projects__img">
-
-                            <div class="projects__modal">
-                                <div>
-                                    <span class="projects__subtitle">Desktop App</span>
-                                    <h3 class="projects__title">Snapmeet , video meeting program </h3>
-                                    <a href="#" class="projects__button button button__small">
-                                        <i class="ri-link"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </article>
-                    </div>
-
-                    <!--=============== SKILLS ===============-->
-                    <div class="skills__content grid" data-content id="skills">
-                        <div class="skills__area">
-                            <h3 class="skills__title">Frontend Developer</h3>
-    
-                            <div class="skills__box">
-                                <div class="skills__group">
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">HTML</h3>
-                                            <span class="skills__level">Advanced</span>
-                                        </div>
-                                    </div>
-        
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">CSS</h3>
-                                            <span class="skills__level">Advanced</span>
-                                        </div>
-                                    </div>
-        
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">JavaScript</h3>
-                                            <span class="skills__level">Intermediate</span>
-                                        </div>
-                                    </div>
-
-                                </div>
-                                
-                                <div class="skills__group">
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">React</h3>
-                                            <span class="skills__level">Advanced</span>
-                                        </div>
-                                    </div>
-        
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Bootstrap</h3>
-                                            <span class="skills__level">Advanced</span>
-                                        </div>
-                                    </div>
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Tailwind</h3>
-                                            <span class="skills__level">Advanced</span>
-                                        </div>
-                                    </div>
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Angular</h3>
-                                            <span class="skills__level">Basic</span>
-                                        </div>
-                                    </div>
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Git</h3>
-                                            <span class="skills__level">Advanced</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="skills__area">
-                            <h3 class="skills__title">Backend Developer</h3>
-    
-                            <div class="skills__box">
-                                <div class="skills__group">
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">PHP</h3>
-                                            <span class="skills__level">Intermediate</span>
-                                        </div>
-                                    </div>
-        
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">MySQL</h3>
-                                            <span class="skills__level">Advanced</span>
-                                        </div>
-                                    </div>
-                                      <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">PostgreSQL</h3>
-                                            <span class="skills__level">Advanced</span>
-                                        </div>
-                                    </div>
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">MongoDB</h3>
-                                            <span class="skills__level">Advanced</span>
-                                        </div>
-                                    </div>
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Firebase</h3>
-                                            <span class="skills__level">Advanced</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                
-                                <div class="skills__group">
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Python</h3>
-                                            <span class="skills__level">Basic</span>
-                                        </div>
-                                    </div>
-        
-                                    <div class="skills__data">
-                                        <i class="ri-checkbox-circle-line"></i>
-        
-                                        <div>
-                                            <h3 class="skills__name">Node Js</h3>
-                                            <span class="skills__level">Advanced</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+            <dl class="skills">
+                <div class="row">
+                    <dt class="label">Backend</dt>
+                    <dd><b>Java (Spring Boot)</b>, <b>.NET / .NET Core</b>, <b>Node.js</b>, Express, Hono, PHP, REST API tasarımı, Swagger/OpenAPI, WebSocket</dd>
                 </div>
-            </section>
-        </main>
+                <div class="row">
+                    <dt class="label">Frontend</dt>
+                    <dd><b>Angular</b>, <b>React</b>, <b>Next.js</b>, TypeScript, JavaScript, Single Page Application (SPA), responsive ve bileşen tabanlı arayüzler, HTML/CSS, Tailwind CSS, React Native</dd>
+                </div>
+                <div class="row">
+                    <dt class="label">Güvenlik ve kimlik</dt>
+                    <dd>JWT, OAuth2 (GitHub OAuth), Spring Security, rol tabanlı yetkilendirme (RBAC), SSL/TLS (Let’s Encrypt)</dd>
+                </div>
+                <div class="row">
+                    <dt class="label">Veri tabanı ve ORM</dt>
+                    <dd><b>PostgreSQL</b>, PostGIS, MS SQL Server, MySQL, MongoDB, Redis, Entity Framework, Spring Data JPA/Hibernate, Drizzle ORM</dd>
+                </div>
+                <div class="row">
+                    <dt class="label">Mimari ve kalite</dt>
+                    <dd>Katmanlı mimari, Repository Pattern, Dependency Injection, unit/integration test, kod inceleme, teknik analiz ve tasarım dokümantasyonu</dd>
+                </div>
+                <div class="row">
+                    <dt class="label">Altyapı ve DevOps</dt>
+                    <dd><b>Docker</b>, Kubernetes, Linux, Nginx, CI/CD (Jenkins), RabbitMQ, BullMQ, VPS kurulumu (Hetzner), izleme ve sağlık kontrolleri</dd>
+                </div>
+                <div class="row">
+                    <dt class="label">Mobil</dt>
+                    <dd>React Native (Expo), iOS ve Android mağaza yayın süreçleri</dd>
+                </div>
+                <div class="row">
+                    <dt class="label">Metodoloji</dt>
+                    <dd>Agile/Scrum, Git/GitHub ile ekip hâlinde geliştirme</dd>
+                </div>
+            </dl>
+        </section>
 
-        <!--=============== FOOTER ===============-->
-        <footer class="footer container">
-            <span class="footer__copy">
-                &#169; M.Aziz Kurt. All rigths reserved
-            </span>
-        </footer>
+        <!--=============== EĞİTİM VE DİLLER ===============-->
+        <section class="wrap" id="egitim" aria-labelledby="egitim-baslik">
+            <h2 id="egitim-baslik">Eğitim ve diller</h2>
 
-        <!--=============== SCROLLREVEAL ===============-->
-        <script src="assets/js/scrollreveal.min.js"></script>
+            <article class="row entry">
+                <p class="label">2026 – Devam ediyor</p>
+                <div>
+                    <h3>Bilgisayar Mühendisliği, Tezli Yüksek Lisans</h3>
+                    <p class="org">Atatürk Üniversitesi</p>
+                    <p>İngilizce program, tahmini mezuniyet 2028.</p>
+                </div>
+            </article>
+            <article class="row entry">
+                <p class="label">2013 – 2019</p>
+                <div>
+                    <h3>Bilgisayar Mühendisliği, Lisans</h3>
+                    <p class="org">Atatürk Üniversitesi</p>
+                </div>
+            </article>
+            <article class="row entry">
+                <h3 class="label">Diller</h3>
+                <p>Türkçe (ana dil), İngilizce (ileri)</p>
+            </article>
+        </section>
+    </main>
 
-        <!--=============== MAIN JS ===============-->
-        <script src="assets/js/main.js"></script>
-    </body>
+    <!--=============== İLETİŞİM ===============-->
+    <footer class="foot" id="iletisim">
+        <div class="wrap">
+            <h2>İletişim</h2>
+            <p class="foot__mail"><a href="mailto:m.aziz.kurt25@gmail.com">m.aziz.kurt25@gmail.com</a></p>
+            <ul class="foot__links">
+                <li><a href="tel:+905465450925">+90 546 545 09 25</a></li>
+                <li><a href="https://wa.me/905465450925?text=Merhaba%2C%20daha%20fazla%20bilgi%20alabilir%20miyim%3F">WhatsApp</a></li>
+                <li><a href="https://www.linkedin.com/in/muhammed-aziz-kurt-b35004125">LinkedIn</a></li>
+                <li><a href="https://github.com/mazizkurt">GitHub</a></li>
+                <li><a href="https://www.instagram.com/aziz.kurt_">Instagram</a></li>
+                <li><a href="https://m.me/aziz.kurt.986227">Messenger</a></li>
+                <li><a href="assets/pdf/Muhammed-Aziz-Kurt-CV.pdf" download>CV (PDF)</a></li>
+            </ul>
+            <p class="foot__copy">© Muhammed Aziz Kurt · Erzurum, Türkiye</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
 </html>
